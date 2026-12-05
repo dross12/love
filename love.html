@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Much I Love You ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #fff0f5;
+            color: #70243b;
+            overflow-x: hidden;
+        }
+
+        header {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+            background:
+                linear-gradient(rgba(80, 0, 30, 0.42),
+                rgba(80, 0, 30, 0.55)),
+                url('https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=1600&q=85');
+            background-position: center;
+            background-size: cover;
+            color: white;
+        }
+
+        header .heart {
+            font-size: 65px;
+            animation: heartbeat 1.3s infinite;
+        }
+
+        header h1 {
+            font-size: clamp(2.5rem, 7vw, 5rem);
+            margin: 15px 0;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            line-height: 1.8;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 28px;
+            background: #ff477e;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #e51f60;
+            transform: translateY(-3px);
+        }
+
+        section {
+            padding: 75px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 20px;
+            color: #c9184a;
+        }
+
+        .intro {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.9;
+            font-size: 1.1rem;
+        }
+
+        .reasons {
+            background: white;
+        }
+
+        .reason-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            max-width: 1000px;
+            margin: 35px auto 0;
+        }
+
+        .reason-card {
+            background: #fff0f5;
+            padding: 30px 20px;
+            border-radius: 20px;
+            box-shadow: 0 6px 20px #c9184a12;
+            transition: 0.3s;
+        }
+
+        .reason-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .reason-card .emoji {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .reason-card h3 {
+            margin-bottom: 12px;
+            color: #c9184a;
+        }
+
+        .reason-card p {
+            line-height: 1.7;
+        }
+
+        .gallery {
+            background: #ffe0eb;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(230px, 1fr));
+            gap: 18px;
+            max-width: 1000px;
+            margin: 35px auto;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 18px;
+            box-shadow: 0 6px 18px #70243b22;
+            transition: 0.35s;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.03);
+        }
+
+        .letter {
+            max-width: 750px;
+            margin: 30px auto 0;
+            background: white;
+            padding: clamp(25px, 5vw, 50px);
+            border-radius: 20px;
+            box-shadow: 0 8px 30px #c9184a12;
+            text-align: left;
+            line-height: 2;
+            font-size: 1.05rem;
+        }
+
+        .letter p {
+            margin-bottom: 18px;
+        }
+
+        .surprise {
+            background: linear-gradient(135deg, #ff8fab, #ff477e);
+            color: white;
+        }
+
+        .surprise h2 {
+            color: white;
+        }
+
+        #secret-message {
+            display: none;
+            max-width: 650px;
+            margin: 30px auto 0;
+            padding: 25px;
+            background: white;
+            color: #c9184a;
+            border-radius: 20px;
+            font-size: 1.3rem;
+            line-height: 1.8;
+        }
+
+        footer {
+            padding: 30px 20px;
+            text-align: center;
+            background: #70243b;
+            color: white;
+            line-height: 1.8;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.18);
+            }
+        }
+
+        @media (max-width: 600px) {
+            header p {
+                font-size: 1rem;
+            }
+
+            section {
+                padding: 55px 18px;
+            }
+
+            .gallery-grid img {
+                height: 260px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="heart">❤️</div>
+
+        <h1>For My Special Girl</h1>
+
+        <p>
+            There are a million ways to say "I love you,"
+            but no words could ever explain how much you
+            truly mean to me.
+        </p>
+
+        <a href="#my-love" class="button">
+            Open My Heart 💌
+        </a>
+    </header>
+
+    <section id="my-love">
+        <h2>How Much I Love You 💗</h2>
+
+        <div class="intro">
+            <p>
+                You make ordinary moments feel special.
+                Your smile can brighten my day, and just
+                thinking about you makes me happy.
+            </p>
+
+            <p>
+                I made this little corner of the internet
+                just for you, to remind you that you are
+                appreciated, cared for, and loved.
+            </p>
+        </div>
+    </section>
+
+    <section class="reasons">
+        <h2>Reasons Why You're Special 🌹</h2>
+
+        <div class="reason-grid">
+
+            <div class="reason-card">
+                <div class="emoji">😊</div>
+                <h3>Your Smile</h3>
+                <p>
+                    Your smile has a way of making even
+                    the hardest days feel a little brighter.
+                </p>
+            </div>
+
+            <div class="reason-card">
+                <div class="emoji">💖</div>
+                <h3>Your Heart</h3>
+                <p>
+                    I appreciate the person you are and
+                    the kindness you bring into my life.
+                </p>
+            </div>
+
+            <div class="reason-card">
+                <div class="emoji">✨</div>
+                <h3>Your Personality</h3>
+                <p>
+                    There is something wonderful about
+                    being able to be myself around you.
+                </p>
+            </div>
+
+            <div class="reason-card">
+                <div class="emoji">🌎</div>
+                <h3>Our Memories</h3>
+                <p>
+                    Every laugh, conversation, and
+                    special moment with you means so much.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>A Little Love Gallery 📸</h2>
+
+        <p>
+            A few beautiful pictures for someone beautiful
+            to me.
+        </p>
+
+        <div class="gallery-grid">
+
+            <img
+                src="C:\Users\Dasha\Pictures\WhatsApp Image 2026-10-13 at 4.25.17 PM.jpeg"
+                alt="Romantic flowers">
+
+            <img
+                src="C:\Users\Dasha\Pictures\WhatsApp Image 2026-10-13 at 4.25.16 PM.jpeg"
+                alt="Romantic hearts">
+
+            <img
+                src="C:\Users\Dasha\Pictures\WhatsApp Image 2026-10-13 at 4.25.17 PM (3).jpeg"
+                alt="Couple sharing a special moment">
+
+            <img
+                src="C:\Users\Dasha\Pictures\WhatsApp Image 2026-10-13 at 4.25.17 PM (2).jpeg"
+                alt="Beautiful romantic celebration">
+
+        </div>
+
+        
+    </section>
+
+    <section>
+        <h2>A Letter From My Heart 💌</h2>
+
+        <div class="letter">
+            <p>My favorite girl, ❤️</p>
+
+            <p>
+                Sometimes I wish I could put all my feelings
+                into words, but even the longest letter
+                would struggle to explain how much you mean
+                to me.
+            </p>
+
+            <p>
+                I appreciate the little things about you,
+                the way you make me smile, the conversations
+                we share, and the memories we continue to
+                make.
+            </p>
+
+            <p>
+                I don't need every day to be perfect.
+                I just appreciate having the chance to
+                share beautiful moments with you and to
+                keep learning more about the amazing person
+                you are.
+            </p>
+
+            <p>
+                No website could ever measure how much
+                I care about you. This is just a small way
+                to show you that you are special to me.
+            </p>
+
+            <p>
+                With lots of love, ❤️<br>
+                <strong>Your favorite person</strong>
+            </p>
+        </div>
+    </section>
+
+    <section class="surprise">
+        <h2>One Last Little Surprise 💝</h2>
+
+        <p>
+            There is something else I want you to know...
+        </p>
+
+        <button class="button"
+            onclick="revealMessage()">
+            Click For A Surprise ❤️
+        </button>
+
+        <div id="secret-message">
+            You are one of the sweetest parts of my life.
+            Never forget how special you are, how much you
+            are appreciated, and how happy I am to know you.
+            You mean more to me than words can explain. 💖
+            <br><br>
+            Always remember that you deserve love,
+            happiness, and beautiful things.
+            🌹💕
+        </div>
+    </section>
+
+    <footer>
+        Made with love, just for you ❤️
+
+        <p>One girl. Countless reasons to smile. 💗</p>
+    </footer>
+
+    <script>
+        function revealMessage() {
+            const message =
+                document.getElementById("secret-message");
+
+            if (message.style.display === "block") {
+                message.style.display = "none";
+            } else {
+                message.style.display = "block";
+                message.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+            }
+        }
+    </script>
+
+</body>
+</html>
